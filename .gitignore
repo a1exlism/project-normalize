@@ -1,0 +1,5 @@
+projects/
+.DS_Store
+CLAUDE.local.md
+.playwright-mcp/
+.worktrees/
